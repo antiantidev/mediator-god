@@ -16,7 +16,7 @@ const mongoose = require("mongoose");
 // Cấu hình
 const config = {
   discord: {
-    token: "7tKWT_RBUEmbH73_6yVPvqN7mWQ7WIPy",
+    token: "",
     clientId: "369903938440527873",
     guildId: "1260419711347462195",
   },
